@@ -15,7 +15,7 @@
 
     <properties>
         <apache.commons-io.version>2.6</apache.commons-io.version>
-        <apache.collections.version>4.0</apache.collections.version>
+        <apache.collections.version>4.1</apache.collections.version>
         <apache.lang.version>3.9</apache.lang.version>
     </properties>
 
